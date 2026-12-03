@@ -1,0 +1,6 @@
+# Crawlers read robots.txt only at the host root (chasebig.github.io/robots.txt, served from the
+# ChaseBig.github.io repo). This copy documents the same rules next to the pages.
+User-agent: *
+Allow: /
+
+Sitemap: https://chasebig.github.io/shift-legal/sitemap.xml
